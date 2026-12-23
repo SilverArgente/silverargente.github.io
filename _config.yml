@@ -88,10 +88,14 @@ publication_category:
     title: "Papers"
   books:
     title: 'Books'
-  manuscripts:
-    title: 'Journal Articles'    
   conferences:
     title: 'Conference Papers'
+  manuscripts:
+    title: 'Journal Articles' 
+  workshops:
+    title: 'Workshop Papers'   
+  talks:
+    title: 'Poster Presentations'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
