@@ -39,13 +39,36 @@
   }
 }
 
+.publication-category-heading {
+  margin-top: 2em;
+  font-size: $type-size-3 !important;
+}
+
+.publication-category-heading:first-of-type {
+  margin-top: 0;
+}
+
 .archive__item-title {
   margin-bottom: 0.25em;
   font-family: $sans-serif-narrow;
+  text-decoration: none !important;
 
   a + a {
     opacity: 0.5;
   }
+
+  a,
+  a:hover {
+    text-decoration: none !important;
+  }
+}
+
+.page__content h2.archive__item-title,
+.page__content .archive__item:hover h2.archive__item-title,
+.archive__item:hover h2.archive__item-title {
+  text-decoration: none !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
 }
 
 /* remove border*/
@@ -77,10 +100,6 @@
 .archive__item:hover {
   .archive__item-teaser {
     box-shadow: 0 0 10px rgba(#000, 0.25);
-  }
-
-  .archive__item-title {
-    text-decoration: underline;
   }
 }
 

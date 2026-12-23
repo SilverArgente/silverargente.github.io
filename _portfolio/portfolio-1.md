@@ -1,7 +1,10 @@
 ---
-title: "Portfolio item number 1"
-excerpt: "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
+title: "Topological Signatures of Immune Response: Characterizing T-Cell Dynamics using Persistent Homology"
+excerpt: |
+  In this project, we used Topological Data Analysis (TDA) to better understand and characterize T-Cell behavior in a 2D simulated environment. Our findings show that certain topological features correlate with aspects of simulated immune response, indicating an interesting connection between cell dynamics, system topology, and intercellular forces.
+
+  A link to our project can be found <a href='/files/Report_Group2.pdf' target='_blank'>here.</a>
+
+  Special thanks to Prof. Lou Kondic for organizing this undergraduate <a href='https://cfsm.njit.edu/' target='_blank'>capstone lab</a>.
 collection: portfolio
 ---
-
-This is an item in your portfolio. It can be have images or nice text. If you name the file .md, it will be parsed as markdown. If you name the file .html, it will be parsed as HTML. 

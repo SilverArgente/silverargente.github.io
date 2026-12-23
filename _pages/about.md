@@ -12,5 +12,5 @@ I am currently an M.S. student studying Applied Mathematics at NJIT, with a spec
 Research Overview
 ======
 
-Broadly speaking, my interests lie in the intersection of optimization and deep learning. My recent research is in using machine learning methods to solve applied tasks for human-in-the-loop systems, and understanding neural networks through the field of Mechanistic Interpretability. 
+Broadly speaking, my interests lie in the intersection of optimization and deep learning. I am interested in theoretical and empirical learning-based approaches to improving algorithmic guarantees. My work thus far has been towards understanding neural networks through the lens of mechanistic interpretability. I also work on ONR-sponsored projects, where I develop human-in-the-loop systems for text curation and predictive modeling.
 
