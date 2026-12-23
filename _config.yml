@@ -23,10 +23,10 @@ repository               : "silverargente/silverargente.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "photo.jpeg"
   name             : "Amogh Dalal"
   pronouns         : "he/him" # example: "she/her"  
-  bio              : "M.S. Student Studying Applied Mathematics at New Jersey Institute of Technology"
+  bio              : "M.S. Student studying Applied Mathematics at New Jersey Institute of Technology"
   location         : "Earth"
   employer         : # "Red Brick University"
   uri              : # URL
@@ -84,6 +84,8 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
+  papers:
+    title: "Papers"
   books:
     title: 'Books'
   manuscripts:
